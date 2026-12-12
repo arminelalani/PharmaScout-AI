@@ -1,0 +1,35 @@
+
+# Credentials and environment variables
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local editor and OS files
+.DS_Store
+.vscode/
+.idea/
+
+# Runtime databases and checkpoints
+checkpoints/
+*.sqlite
+*.sqlite3
+*.db
+
+# Intermediate development reports
+reports_v3/
+reports_v4/
+
+# Logs
+*.log
+
+# Accidental duplicate file
+touch checkpoint_store.py

@@ -1,0 +1,356 @@
+{
+  "retrieval_info": {
+    "strategy": "standard_rag"
+  },
+  "profile": {
+    "topic": "Machine learning prediction of medication-related osteonecrosis of the jaw after tooth extraction",
+    "budget_usd": 500,
+    "time_weeks": 12,
+    "resources": "Laptop; public datasets only; no confirmed access to clinical records or radiographs"
+  },
+  "mode": "rag",
+  "papers": [
+    {
+      "pmid": "41585134",
+      "title": "Applications of artificial intelligence in tooth extraction: A systematic review.",
+      "abstract": "BACKGROUND/PURPOSE: Tooth extraction is a common procedure in dental treatment. In recent years, with the advancement of artificial intelligence (AI) technology, research on tooth extraction using AI has been increasing. In the present study, we consider the applicability of AI to tooth extraction through a literature review.\nMATERIALS AND METHODS: The PubMed, Scopus, and Web of Science databases were searched for (\"tooth extraction\") AND (\"artificial intelligence\" OR \"machine learning\" OR \"deep learning\") in June 2024.\nRESULTS: Thirty-five articles matched the eligibility criteria and were extracted for this review. The most widely covered topics were \"relationship between the root of the tooth and the inferior alveolar nerve\" and \"tooth extraction decision-making\" with 10 and 8 articles, respectively. These two topics are considered to be important factors that determine risk and treatment options in clinical decision-making. Next, there were six articles about tooth extraction difficulty, preparation, and time, and four articles about maxillary sinus evaluation. Furthermore, there were three articles about predictive models for osteonecrosis and osteomyelitis of the jaw, and two articles each about post-extraction complications and the use of ChatGPT, which were the fewest in number.\nCONCLUSION: Findings from these papers will contribute to improving decision-making processes, treatment strategies, and preventive measures in dental care and are expected to serve as a foundation for future research. Furthermore, the diversity of each topic reflects the complexity and evolution of dental care and suggests that further exploration is warranted in future research.",
+      "year": "2026",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41585134/",
+      "search_metadata": {
+        "query": "(machine learning OR artificial intelligence OR deep learning) AND (medication-related osteonecrosis of the jaw OR MRONJ OR osteonecrosis) AND (tooth extraction OR dental extraction)",
+        "total_matches": 5,
+        "query_translation": "(\"machine learning\"[MeSH Terms] OR (\"machine\"[All Fields] AND \"learning\"[All Fields]) OR \"machine learning\"[All Fields] OR (\"artificial intelligence\"[MeSH Terms] OR (\"artificial\"[All Fields] AND \"intelligence\"[All Fields]) OR \"artificial intelligence\"[All Fields]) OR (\"deep learning\"[MeSH Terms] OR (\"deep\"[All Fields] AND \"learning\"[All Fields]) OR \"deep learning\"[All Fields])) AND ((\"medication-related\"[All Fields] AND (\"osteonecrosis\"[MeSH Terms] OR \"osteonecrosis\"[All Fields] OR \"osteonecroses\"[All Fields]) AND (\"jaw\"[MeSH Terms] OR \"jaw\"[All Fields])) OR \"MRONJ\"[All Fields] OR (\"osteonecrosis\"[MeSH Terms] OR \"osteonecrosis\"[All Fields] OR \"osteonecroses\"[All Fields])) AND (\"tooth extraction\"[MeSH Terms] OR (\"tooth\"[All Fields] AND \"extraction\"[All Fields]) OR \"tooth extraction\"[All Fields] OR (\"tooth extraction\"[MeSH Terms] OR (\"tooth\"[All Fields] AND \"extraction\"[All Fields]) OR \"tooth extraction\"[All Fields] OR (\"dental\"[All Fields] AND \"extraction\"[All Fields]) OR \"dental extraction\"[All Fields]))"
+      }
+    },
+    {
+      "pmid": "41074944",
+      "title": "Segmenting beyond the imaging data: creation of anatomically valid edentulous mandibular geometries for surgical planning using artificial intelligence.",
+      "abstract": "BACKGROUND AND OBJECTIVES: Mandibular reconstruction following continuity resection due to tumor ablation or osteonecrosis remains a significant challenge in maxillofacial surgery. Virtual surgical planning (VSP) relies on accurate segmentation of the mandible, yet existing AI models typically include teeth, making them unsuitable for planning of autologous transplants dimensions aiming for reconstructing edentulous mandibles optimized for dental implant insertion. This study investigates the feasibility of using deep learning-based segmentation to generate anatomically valid, toothless mandibles from dentate CT scans, ensuring geometric accuracy for reconstructive planning.\nMETHODS: A two-stage convolutional neural network (CNN) approach was employed to segment mandibles from computed tomography (CT) data. The dataset (n = 246) included dentate, partially dentate, and edentulous mandibles. Ground truth segmentations were manually modified to create Class III (moderate alveolar atrophy) and Class V (severe atrophy) models, representing different degrees of post-extraction bone resorption. The AI models were trained on the original (O), Class III (Cl. III), and Class V (Cl. V) datasets, and performance was evaluated using Dice similarity coefficients (DSC), average surface distance, and automatically detected anatomical curvatures.\nRESULTS: AI-generated segmentations demonstrated high anatomical accuracy across all models, with mean DSCs exceeding 0.94. Accuracy was highest in edentulous mandibles (DSC 0.96 ± 0.014) and slightly lower in fully dentate cases, particularly for Class V modifications (DSC 0.936 ± 0.030). The caudolateral curve remained consistent, confirming that baseline mandibular geometry was preserved despite alveolar ridge modifications.\nCONCLUSIONS: This study confirms that AI-driven segmentation can generate anatomically valid edentulous mandibles from dentate CT scans with high accuracy. The innovation of the work is the precise adaptation of alveolar ridge geometry, making it a valuable tool for patient-specific virtual surgical planning in mandibular reconstruction.",
+      "year": "2025",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41074944/",
+      "search_metadata": {
+        "query": "(machine learning OR artificial intelligence OR deep learning) AND (medication-related osteonecrosis of the jaw OR MRONJ OR osteonecrosis) AND (tooth extraction OR dental extraction)",
+        "total_matches": 5,
+        "query_translation": "(\"machine learning\"[MeSH Terms] OR (\"machine\"[All Fields] AND \"learning\"[All Fields]) OR \"machine learning\"[All Fields] OR (\"artificial intelligence\"[MeSH Terms] OR (\"artificial\"[All Fields] AND \"intelligence\"[All Fields]) OR \"artificial intelligence\"[All Fields]) OR (\"deep learning\"[MeSH Terms] OR (\"deep\"[All Fields] AND \"learning\"[All Fields]) OR \"deep learning\"[All Fields])) AND ((\"medication-related\"[All Fields] AND (\"osteonecrosis\"[MeSH Terms] OR \"osteonecrosis\"[All Fields] OR \"osteonecroses\"[All Fields]) AND (\"jaw\"[MeSH Terms] OR \"jaw\"[All Fields])) OR \"MRONJ\"[All Fields] OR (\"osteonecrosis\"[MeSH Terms] OR \"osteonecrosis\"[All Fields] OR \"osteonecroses\"[All Fields])) AND (\"tooth extraction\"[MeSH Terms] OR (\"tooth\"[All Fields] AND \"extraction\"[All Fields]) OR \"tooth extraction\"[All Fields] OR (\"tooth extraction\"[MeSH Terms] OR (\"tooth\"[All Fields] AND \"extraction\"[All Fields]) OR \"tooth extraction\"[All Fields] OR (\"dental\"[All Fields] AND \"extraction\"[All Fields]) OR \"dental extraction\"[All Fields]))"
+      }
+    },
+    {
+      "pmid": "37394932",
+      "title": "Prediction of medication-related osteonecrosis of the jaw (MRONJ) using automated machine learning in patients with osteoporosis associated with dental extraction and implantation: a retrospective study.",
+      "abstract": "OBJECTIVES: This study aimed to develop and validate machine learning (ML) models using H2O-AutoML, an automated ML program, for predicting medication-related osteonecrosis of the jaw (MRONJ) in patients with osteoporosis undergoing tooth extraction or implantation. Patients and.\nMETHODS: We conducted a retrospective chart review of 340 patients who visited Dankook University Dental Hospital between January 2019 and June 2022 who met the following inclusion criteria: female, age ≥55 years, osteoporosis treated with antiresorptive therapy, and recent dental extraction or implantation. We considered medication administration and duration, demographics, and systemic factors (age and medical history). Local factors, such as surgical method, number of operated teeth, and operation area, were also included. Six algorithms were used to generate the MRONJ prediction model.\nRESULTS: Gradient boosting demonstrated the best diagnostic accuracy, with an area under the receiver operating characteristic curve (AUC) of 0.8283. Validation with the test dataset yielded a stable AUC of 0.7526. Variable importance analysis identified duration of medication as the most important variable, followed by age, number of teeth operated, and operation site.\nCONCLUSION: ML models can help predict MRONJ occurrence in patients with osteoporosis undergoing tooth extraction or implantation based on questionnaire data acquired at the first visit.",
+      "year": "2023",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37394932/",
+      "search_metadata": {
+        "query": "(predict* OR risk assessment) AND (medication-related osteonecrosis of the jaw OR MRONJ) AND (machine learning OR AI) AND (tooth extraction OR dental extraction)",
+        "total_matches": 2,
+        "query_translation": "(\"predict*\"[All Fields] OR (\"risk assessment\"[MeSH Terms] OR (\"risk\"[All Fields] AND \"assessment\"[All Fields]) OR \"risk assessment\"[All Fields])) AND ((\"medication-related\"[All Fields] AND (\"osteonecrosis\"[MeSH Terms] OR \"osteonecrosis\"[All Fields] OR \"osteonecroses\"[All Fields]) AND (\"jaw\"[MeSH Terms] OR \"jaw\"[All Fields])) OR \"MRONJ\"[All Fields]) AND (\"machine learning\"[MeSH Terms] OR (\"machine\"[All Fields] AND \"learning\"[All Fields]) OR \"machine learning\"[All Fields] OR (\"antagonists and inhibitors\"[MeSH Subheading] OR (\"antagonists\"[All Fields] AND \"inhibitors\"[All Fields]) OR \"antagonists and inhibitors\"[All Fields] OR \"ai\"[All Fields])) AND (\"tooth extraction\"[MeSH Terms] OR (\"tooth\"[All Fields] AND \"extraction\"[All Fields]) OR \"tooth extraction\"[All Fields] OR (\"tooth extraction\"[MeSH Terms] OR (\"tooth\"[All Fields] AND \"extraction\"[All Fields]) OR \"tooth extraction\"[All Fields] OR (\"dental\"[All Fields] AND \"extraction\"[All Fields]) OR \"dental extraction\"[All Fields]))"
+      }
+    },
+    {
+      "pmid": "29698784",
+      "title": "Machine learning to predict the occurrence of bisphosphonate-related osteonecrosis of the jaw associated with dental extraction: A preliminary report.",
+      "abstract": "INTRODUCTION: The aim of this study was to build and validate five types of machine learning models that can predict the occurrence of BRONJ associated with dental extraction in patients taking bisphosphonates for the management of osteoporosis.\nPATIENTS & METHODS: A retrospective review of the medical records was conducted to obtain cases and controls for the study. Total 125 patients consisting of 41 cases and 84 controls were selected for the study. Five machine learning prediction algorithms including multivariable logistic regression model, decision tree, support vector machine, artificial neural network, and random forest were implemented. The outputs of these models were compared with each other and also with conventional methods, such as serum CTX level. Area under the receiver operating characteristic (ROC) curve (AUC) was used to compare the results.\nRESULTS: The performance of machine learning models was significantly superior to conventional statistical methods and single predictors. The random forest model yielded the best performance (AUC = 0.973), followed by artificial neural network (AUC = 0.915), support vector machine (AUC = 0.882), logistic regression (AUC = 0.844), decision tree (AUC = 0.821), drug holiday alone (AUC = 0.810), and CTX level alone (AUC = 0.630).\nCONCLUSIONS: Machine learning methods showed superior performance in predicting BRONJ associated with dental extraction compared to conventional statistical methods using drug holiday and serum CTX level. Machine learning can thus be applied in a wide range of clinical studies.",
+      "year": "2018",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29698784/",
+      "search_metadata": {
+        "query": "(machine learning OR artificial intelligence OR deep learning) AND (medication-related osteonecrosis of the jaw OR MRONJ OR osteonecrosis) AND (tooth extraction OR dental extraction)",
+        "total_matches": 5,
+        "query_translation": "(\"machine learning\"[MeSH Terms] OR (\"machine\"[All Fields] AND \"learning\"[All Fields]) OR \"machine learning\"[All Fields] OR (\"artificial intelligence\"[MeSH Terms] OR (\"artificial\"[All Fields] AND \"intelligence\"[All Fields]) OR \"artificial intelligence\"[All Fields]) OR (\"deep learning\"[MeSH Terms] OR (\"deep\"[All Fields] AND \"learning\"[All Fields]) OR \"deep learning\"[All Fields])) AND ((\"medication-related\"[All Fields] AND (\"osteonecrosis\"[MeSH Terms] OR \"osteonecrosis\"[All Fields] OR \"osteonecroses\"[All Fields]) AND (\"jaw\"[MeSH Terms] OR \"jaw\"[All Fields])) OR \"MRONJ\"[All Fields] OR (\"osteonecrosis\"[MeSH Terms] OR \"osteonecrosis\"[All Fields] OR \"osteonecroses\"[All Fields])) AND (\"tooth extraction\"[MeSH Terms] OR (\"tooth\"[All Fields] AND \"extraction\"[All Fields]) OR \"tooth extraction\"[All Fields] OR (\"tooth extraction\"[MeSH Terms] OR (\"tooth\"[All Fields] AND \"extraction\"[All Fields]) OR \"tooth extraction\"[All Fields] OR (\"dental\"[All Fields] AND \"extraction\"[All Fields]) OR \"dental extraction\"[All Fields]))"
+      }
+    },
+    {
+      "pmid": "42351546",
+      "title": "Development of a Machine Learning-Based Triage Score for Medication-Related Osteonecrosis of the Jaw in Osteoporosis Patients Undergoing Tooth Extraction.",
+      "abstract": "Background/Objectives: Medication-related osteonecrosis of the jaw (MRONJ) is a serious complication in osteoporosis patients undergoing tooth extraction. This study aimed to develop and evaluate an interpretable, machine learning-derived triage score for rapid risk stratification at the initial dental visit. Methods: This retrospective study included 850 osteoporosis patients (443 MRONJ, 407 controls) in the derivation cohort and 559 independent multicenter MRONJ cases for external evaluation. A reference random forest model identified a hierarchical feature structure, which was translated into an additive integer-weighted scoring system through systematic hyperparameter optimization. Structural tipping points were identified using isotonic regression and first discrete derivative analysis. Internal performance was further characterized by sensitivity, specificity, PPV, NPV, calibration slope and intercept, the Hosmer-Lemeshow test, decision curve analysis, bootstrap optimism correction, and subgroup analyses. External evaluation assessed three-tier distribution concordance and case capture rates with non-inferiority testing. Results: The reference random forest achieved an AUC of 0.792. The final MRONJ triage score (range 0-17) incorporated six binary predictors with mutually exclusive drug route categories. The triage score preserved discriminative performance (AUC 0.772; ΔAUC = 0.020; p = 0.149). Two tipping points at scores 7 and 14 defined three risk tiers: low (0-6; 20.9%), moderate (7-13; 55.3%), and high (≥14; 83.5%). At the moderate-risk threshold (≥7), the score achieved sensitivity 90.3% (95% CI 87.2-92.7%) and specificity 45.0% (40.2-49.8%); at the high-risk threshold (≥14), specificity rose to 91.4% and PPV to 83.1%. Calibration was adequate (slope 0.994; intercept 0.0006; Hosmer-Lemeshow p = 0.381), and decision curve analysis demonstrated higher net benefit than reference strategies across all clinically relevant threshold probabilities. The bootstrap optimism-corrected AUC was 0.778, and discriminative performance remained stable across age, route, duration, and site subgroups (AUC range 0.70-0.79). In the external cohort, the case capture rate at the ≥7 threshold was non-inferior (83.4% vs. 88.0%; Δ = -4.6%; margin -10%). Conclusions: The MRONJ triage score demonstrated stable discrimination and reproducible case capture in an independent multicenter cohort. By relying on six variables obtainable at the initial dental visit, this framework may have the potential to reduce unnecessary tertiary referrals and support safer clinical decision-making, although this benefit was not directly demonstrated and requires confirmation in prospective implementation studies.",
+      "year": "2026",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42351546/",
+      "search_metadata": {
+        "query": "(predict* OR risk assessment) AND (medication-related osteonecrosis of the jaw OR MRONJ) AND (machine learning OR AI) AND (tooth extraction OR dental extraction)",
+        "total_matches": 2,
+        "query_translation": "(\"predict*\"[All Fields] OR (\"risk assessment\"[MeSH Terms] OR (\"risk\"[All Fields] AND \"assessment\"[All Fields]) OR \"risk assessment\"[All Fields])) AND ((\"medication-related\"[All Fields] AND (\"osteonecrosis\"[MeSH Terms] OR \"osteonecrosis\"[All Fields] OR \"osteonecroses\"[All Fields]) AND (\"jaw\"[MeSH Terms] OR \"jaw\"[All Fields])) OR \"MRONJ\"[All Fields]) AND (\"machine learning\"[MeSH Terms] OR (\"machine\"[All Fields] AND \"learning\"[All Fields]) OR \"machine learning\"[All Fields] OR (\"antagonists and inhibitors\"[MeSH Subheading] OR (\"antagonists\"[All Fields] AND \"inhibitors\"[All Fields]) OR \"antagonists and inhibitors\"[All Fields] OR \"ai\"[All Fields])) AND (\"tooth extraction\"[MeSH Terms] OR (\"tooth\"[All Fields] AND \"extraction\"[All Fields]) OR \"tooth extraction\"[All Fields] OR (\"tooth extraction\"[MeSH Terms] OR (\"tooth\"[All Fields] AND \"extraction\"[All Fields]) OR \"tooth extraction\"[All Fields] OR (\"dental\"[All Fields] AND \"extraction\"[All Fields]) OR \"dental extraction\"[All Fields]))"
+      }
+    }
+  ],
+  "evidence": [],
+  "screening": [],
+  "draft": {
+    "gaps": [
+      {
+        "text": "There is limited information on the use of publicly available datasets specifically for machine learning prediction of MRONJ after tooth extraction without access to clinical records or radiographs.",
+        "pmids": [
+          "37394932",
+          "29698784",
+          "42351546"
+        ]
+      }
+    ],
+    "ideas": [
+      {
+        "title": "Development of a Machine Learning Model Using Questionnaire and Demographic Data to Predict MRONJ Risk After Tooth Extraction",
+        "hypothesis": "A machine learning model trained on publicly available datasets containing patient demographics, medication history, and procedural details can accurately predict the risk of MRONJ after tooth extraction without requiring clinical records or radiographs.",
+        "rationale": [
+          {
+            "text": "Previous studies have successfully developed ML models predicting MRONJ using clinical and questionnaire data, achieving good accuracy (AUC up to 0.8283) without necessarily relying on imaging data.",
+            "pmids": [
+              "37394932"
+            ]
+          },
+          {
+            "text": "A triage score based on six variables obtainable at the initial dental visit showed stable discrimination and reproducible case capture, suggesting that models based on limited but relevant variables can be effective.",
+            "pmids": [
+              "42351546"
+            ]
+          }
+        ],
+        "method": "Collect publicly available datasets or published data with relevant features such as age, medication duration, surgical method, and number of teeth operated. Use automated machine learning tools to train and validate models such as gradient boosting or random forest. Evaluate model performance using AUC, sensitivity, and specificity metrics.",
+        "data_requirements": [
+          "Public datasets with patient demographics, medication history, and tooth extraction details",
+          "Data on MRONJ occurrence as outcome labels"
+        ]
+      },
+      {
+        "title": "Utilization of AI-Driven Anatomical Modeling to Enhance Feature Extraction for MRONJ Prediction",
+        "hypothesis": "AI-based segmentation and anatomical modeling of mandibular structures from publicly available imaging datasets can provide derived features that improve machine learning prediction of MRONJ risk after tooth extraction.",
+        "rationale": [
+          {
+            "text": "AI-driven segmentation can generate anatomically valid mandibular geometries, which could be used to extract features related to bone structure and atrophy relevant to MRONJ risk.",
+            "pmids": [
+              "41074944"
+            ]
+          }
+        ],
+        "method": "Use publicly available CT scan datasets to apply deep learning segmentation models to generate edentulous mandibular geometries. Extract geometric and anatomical features to augment clinical data for ML model training. Evaluate if inclusion of these features improves prediction accuracy.",
+        "data_requirements": [
+          "Public CT imaging datasets of mandibles",
+          "Tools for deep learning-based segmentation and feature extraction",
+          "Clinical or simulated MRONJ outcome data for model training"
+        ]
+      }
+    ]
+  },
+  "checks": [],
+  "rounds": 0,
+  "proposal": {
+    "title": "Development of a Machine Learning Model Using Publicly Available Non-Imaging Data to Predict Medication-Related Osteonecrosis of the Jaw (MRONJ) After Tooth Extraction",
+    "question": "Can a machine learning model trained on publicly available datasets containing patient demographics, medication history, and procedural details accurately predict the risk of MRONJ after tooth extraction without requiring clinical records or radiographs?",
+    "aims": [
+      "To collect and curate publicly available datasets with relevant features such as age, medication duration, surgical method, and number of teeth operated, along with MRONJ outcome labels.",
+      "To develop and validate machine learning models (e.g., gradient boosting, random forest) using these datasets to predict MRONJ risk after tooth extraction.",
+      "To evaluate the predictive performance of the models using metrics such as area under the receiver operating characteristic curve (AUC), sensitivity, and specificity.",
+      "To assess the feasibility of using questionnaire and demographic data alone for MRONJ risk prediction, enabling risk stratification at the initial dental visit without imaging or clinical records."
+    ],
+    "methodology": "We will identify and obtain publicly available datasets or published data sources containing patient demographics, medication history, procedural details related to tooth extraction, and MRONJ occurrence as outcome labels. Using these data, we will preprocess and engineer features relevant to MRONJ risk prediction. Automated machine learning tools such as H2O-AutoML will be employed to train multiple models including gradient boosting and random forest classifiers. Model performance will be validated using cross-validation and test splits. Feature importance will be analyzed to identify key predictors. The final model will be evaluated for discrimination (AUC), sensitivity, specificity, and calibration.",
+    "evaluation": "Model performance will be assessed primarily by AUC to measure discrimination ability. Sensitivity and specificity at clinically relevant thresholds will be calculated to understand the trade-offs in risk prediction. Calibration plots and statistical tests (e.g., Hosmer-Lemeshow) will evaluate model calibration. Feature importance and interpretability will be examined to ensure clinical relevance. External validation will be considered if additional datasets become available.",
+    "data_requirements": [
+      "Public datasets with patient demographics, medication history, and tooth extraction procedural details.",
+      "Outcome labels indicating occurrence or absence of MRONJ after tooth extraction."
+    ],
+    "scientific_claims": [
+      {
+        "text": "Machine learning models can predict MRONJ occurrence in patients undergoing tooth extraction using questionnaire and demographic data with good accuracy (AUC up to 0.8283).",
+        "pmids": [
+          "37394932"
+        ]
+      },
+      {
+        "text": "A triage score based on six variables obtainable at the initial dental visit demonstrated stable discrimination and reproducible case capture for MRONJ risk stratification.",
+        "pmids": [
+          "42351546"
+        ]
+      }
+    ],
+    "risks": [
+      "Limited availability or completeness of publicly available datasets with all required features and MRONJ outcome labels.",
+      "Potential class imbalance due to relatively low incidence of MRONJ in datasets, affecting model training and evaluation.",
+      "Lack of access to clinical records or radiographs may limit model performance compared to models incorporating imaging data.",
+      "Generalizability of the model may be limited without external validation on independent cohorts."
+    ],
+    "assumptions": [
+      "Public datasets with sufficient relevant features and MRONJ outcome labels are accessible for use.",
+      "Questionnaire and demographic data alone contain sufficient predictive information for MRONJ risk.",
+      "Automated machine learning tools can effectively optimize model selection and hyperparameters within the project timeline and budget.",
+      "Computational resources on a standard laptop are adequate for model training and evaluation given dataset sizes."
+    ],
+    "timeline": [
+      {
+        "task": "Literature review and identification of publicly available datasets",
+        "weeks": 2
+      },
+      {
+        "task": "Data acquisition, cleaning, and preprocessing",
+        "weeks": 3
+      },
+      {
+        "task": "Feature engineering and exploratory data analysis",
+        "weeks": 2
+      },
+      {
+        "task": "Model development using automated machine learning tools",
+        "weeks": 3
+      },
+      {
+        "task": "Model evaluation, interpretation, and validation",
+        "weeks": 1
+      },
+      {
+        "task": "Preparation of report and dissemination of findings",
+        "weeks": 1
+      }
+    ],
+    "budget": [
+      {
+        "item": "Data access and acquisition",
+        "quantity": 1.0,
+        "unit_cost_usd": 0.0,
+        "assumption": "Datasets are publicly available and free to access.",
+        "subtotal_usd": 0.0
+      },
+      {
+        "item": "Computational resources (laptop usage)",
+        "quantity": 1.0,
+        "unit_cost_usd": 0.0,
+        "assumption": "Existing laptop sufficient for analysis.",
+        "subtotal_usd": 0.0
+      },
+      {
+        "item": "Software tools (open-source or free versions)",
+        "quantity": 1.0,
+        "unit_cost_usd": 0.0,
+        "assumption": "Use of free automated ML tools such as H2O-AutoML.",
+        "subtotal_usd": 0.0
+      }
+    ],
+    "limitations": [
+      "No access to clinical records or radiographs may limit model accuracy compared to models incorporating imaging data.",
+      "Dependence on publicly available datasets may restrict the diversity and size of training data.",
+      "External validation may not be feasible within the project timeline and budget.",
+      "Model predictions are limited to risk estimation and cannot replace clinical diagnosis or imaging assessments."
+    ]
+  },
+  "validation": {
+    "claim_audit": [
+      {
+        "claim": {
+          "text": "Machine learning models can predict MRONJ occurrence in patients undergoing tooth extraction using questionnaire and demographic data with good accuracy (AUC up to 0.8283).",
+          "pmids": [
+            "37394932"
+          ]
+        },
+        "pmids_valid": true,
+        "supported": true
+      },
+      {
+        "claim": {
+          "text": "A triage score based on six variables obtainable at the initial dental visit demonstrated stable discrimination and reproducible case capture for MRONJ risk stratification.",
+          "pmids": [
+            "42351546"
+          ]
+        },
+        "pmids_valid": true,
+        "supported": true
+      }
+    ],
+    "known_cost_usd": 0.0,
+    "estimated_total_usd": 0.0,
+    "budget_status": "within_assumed_budget",
+    "sequential_weeks": 12,
+    "timeline_over_limit": false,
+    "warning": "Only structured scientific claims are audited; other narrative requires human review. Semantic checks are model judgments."
+  },
+  "revision_rounds": 0,
+  "revision_history": [],
+  "checkpoint": {
+    "thread_id": "mronj-rag-v5-001",
+    "database": "checkpoints/pharmascout.sqlite",
+    "resumed": false
+  },
+  "metrics": {
+    "runtime_seconds": 37.01,
+    "llm_calls": 5,
+    "completed_calls": 5,
+    "failed_calls": 0,
+    "calls_missing_usage": 0,
+    "input_tokens": 12321,
+    "output_tokens": 1756,
+    "total_tokens": 14077,
+    "usage_by_model": {
+      "gpt-4.1-mini-2025-04-14": {
+        "total_tokens": 14077,
+        "input_tokens": 12321,
+        "output_tokens": 1756,
+        "output_token_details": {
+          "reasoning": 0,
+          "audio": 0
+        },
+        "input_token_details": {
+          "cache_read": 0,
+          "audio": 0
+        }
+      }
+    },
+    "metrics_scope": "current_run",
+    "search_trace": [
+      {
+        "query": "(machine learning OR artificial intelligence OR deep learning) AND (medication-related osteonecrosis of the jaw OR MRONJ OR osteonecrosis) AND (tooth extraction OR dental extraction)",
+        "limit": 6,
+        "cached": false,
+        "returned": 5,
+        "total_matches": 5,
+        "query_translation": "(\"machine learning\"[MeSH Terms] OR (\"machine\"[All Fields] AND \"learning\"[All Fields]) OR \"machine learning\"[All Fields] OR (\"artificial intelligence\"[MeSH Terms] OR (\"artificial\"[All Fields] AND \"intelligence\"[All Fields]) OR \"artificial intelligence\"[All Fields]) OR (\"deep learning\"[MeSH Terms] OR (\"deep\"[All Fields] AND \"learning\"[All Fields]) OR \"deep learning\"[All Fields])) AND ((\"medication-related\"[All Fields] AND (\"osteonecrosis\"[MeSH Terms] OR \"osteonecrosis\"[All Fields] OR \"osteonecroses\"[All Fields]) AND (\"jaw\"[MeSH Terms] OR \"jaw\"[All Fields])) OR \"MRONJ\"[All Fields] OR (\"osteonecrosis\"[MeSH Terms] OR \"osteonecrosis\"[All Fields] OR \"osteonecroses\"[All Fields])) AND (\"tooth extraction\"[MeSH Terms] OR (\"tooth\"[All Fields] AND \"extraction\"[All Fields]) OR \"tooth extraction\"[All Fields] OR (\"tooth extraction\"[MeSH Terms] OR (\"tooth\"[All Fields] AND \"extraction\"[All Fields]) OR \"tooth extraction\"[All Fields] OR (\"dental\"[All Fields] AND \"extraction\"[All Fields]) OR \"dental extraction\"[All Fields]))",
+        "pmids": [
+          "41585134",
+          "41074944",
+          "37394932",
+          "29698784",
+          "42351546"
+        ]
+      },
+      {
+        "query": "(predict* OR risk assessment) AND (medication-related osteonecrosis of the jaw OR MRONJ) AND (machine learning OR AI) AND (tooth extraction OR dental extraction)",
+        "limit": 6,
+        "cached": false,
+        "returned": 2,
+        "total_matches": 2,
+        "query_translation": "(\"predict*\"[All Fields] OR (\"risk assessment\"[MeSH Terms] OR (\"risk\"[All Fields] AND \"assessment\"[All Fields]) OR \"risk assessment\"[All Fields])) AND ((\"medication-related\"[All Fields] AND (\"osteonecrosis\"[MeSH Terms] OR \"osteonecrosis\"[All Fields] OR \"osteonecroses\"[All Fields]) AND (\"jaw\"[MeSH Terms] OR \"jaw\"[All Fields])) OR \"MRONJ\"[All Fields]) AND (\"machine learning\"[MeSH Terms] OR (\"machine\"[All Fields] AND \"learning\"[All Fields]) OR \"machine learning\"[All Fields] OR (\"antagonists and inhibitors\"[MeSH Subheading] OR (\"antagonists\"[All Fields] AND \"inhibitors\"[All Fields]) OR \"antagonists and inhibitors\"[All Fields] OR \"ai\"[All Fields])) AND (\"tooth extraction\"[MeSH Terms] OR (\"tooth\"[All Fields] AND \"extraction\"[All Fields]) OR \"tooth extraction\"[All Fields] OR (\"tooth extraction\"[MeSH Terms] OR (\"tooth\"[All Fields] AND \"extraction\"[All Fields]) OR \"tooth extraction\"[All Fields] OR (\"dental\"[All Fields] AND \"extraction\"[All Fields]) OR \"dental extraction\"[All Fields]))",
+        "pmids": [
+          "37394932",
+          "42351546"
+        ]
+      }
+    ],
+    "dataset_search_calls": 0,
+    "papers_retrieved": 5,
+    "papers_included": 0,
+    "revision_rounds": 0
+  },
+  "cumulative_metrics": {
+    "llm_calls": 5,
+    "completed_calls": 5,
+    "failed_calls": 0,
+    "input_tokens": 12321,
+    "output_tokens": 1756,
+    "calls_missing_usage": 0,
+    "total_tokens": 14077,
+    "metrics_scope": "recorded_thread_lifetime",
+    "execution_attempts": 1,
+    "cumulative_runtime_seconds": 37.01
+  },
+  "graph_mermaid": "---\nconfig:\n  flowchart:\n    curve: linear\n---\ngraph TD;\n\t__start__([<p>__start__</p>]):::first\n\tscientist(scientist)\n\tplanner(planner)\n\tvalidate(validate)\n\tretrieve(retrieve)\n\t__end__([<p>__end__</p>]):::last\n\t__start__ --> retrieve;\n\tplanner --> validate;\n\tretrieve --> scientist;\n\tscientist --> planner;\n\tvalidate --> __end__;\n\tclassDef default fill:#f2f0ff,line-height:1.2\n\tclassDef first fill-opacity:0\n\tclassDef last fill:#bfb6fc\n"
+}

@@ -1,0 +1,39 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	scientist(scientist)
+	planner(planner)
+	validate(validate)
+	retrieve(retrieve)
+	extract(extract)
+	critic(critic)
+	reflect(reflect)
+	dataset_discovery(dataset_discovery)
+	feasibility(feasibility)
+	feasibility_gate(feasibility_gate)
+	revise_proposal(revise_proposal)
+	finalize(finalize)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> retrieve;
+	critic -.-> dataset_discovery;
+	critic -.-> reflect;
+	dataset_discovery --> feasibility;
+	extract --> scientist;
+	feasibility --> feasibility_gate;
+	feasibility_gate --> planner;
+	planner --> validate;
+	reflect -.-> critic;
+	reflect -.-> dataset_discovery;
+	retrieve --> extract;
+	revise_proposal --> validate;
+	scientist --> critic;
+	validate -.-> finalize;
+	validate -.-> revise_proposal;
+	finalize --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

@@ -1,0 +1,202 @@
+{
+  "profile": {
+    "topic": "Machine learning prediction of medication-related osteonecrosis of the jaw after tooth extraction",
+    "budget_usd": 500,
+    "time_weeks": 12,
+    "resources": "Laptop; public datasets only; no confirmed access to clinical records or radiographs"
+  },
+  "mode": "llm",
+  "papers": [],
+  "evidence": [],
+  "screening": [],
+  "draft": {
+    "gaps": [
+      {
+        "text": "There is a lack of publicly available datasets specifically linking medication-related osteonecrosis of the jaw (MRONJ) occurrence after tooth extraction with detailed patient medication and clinical outcome data suitable for machine learning.",
+        "pmids": []
+      }
+    ],
+    "ideas": [
+      {
+        "title": "Development of a Machine Learning Model to Predict MRONJ Risk Using Publicly Available Medication and Dental Procedure Data",
+        "hypothesis": "Machine learning models can predict the risk of MRONJ after tooth extraction by integrating medication history and dental procedure data from public datasets.",
+        "rationale": [
+          {
+            "text": "Although clinical records and radiographs are not accessible, public datasets containing medication prescriptions and dental procedure codes may provide sufficient features for risk prediction.",
+            "pmids": []
+          }
+        ],
+        "method": "Collect and preprocess publicly available datasets containing medication and dental procedure information. Engineer features relevant to MRONJ risk (e.g., bisphosphonate use, tooth extraction codes). Train and validate machine learning classifiers (e.g., random forest, gradient boosting) to predict MRONJ occurrence. Evaluate model performance using cross-validation and metrics such as AUC-ROC.",
+        "data_requirements": [
+          "Public datasets with medication prescription data",
+          "Public datasets with dental procedure codes",
+          "Labels or proxies for MRONJ occurrence"
+        ]
+      },
+      {
+        "title": "Use of Synthetic Data Generation to Augment Public Datasets for MRONJ Prediction Modeling",
+        "hypothesis": "Synthetic data generation can augment limited public datasets to improve machine learning prediction of MRONJ risk after tooth extraction.",
+        "rationale": [
+          {
+            "text": "Due to the scarcity of labeled MRONJ cases in public datasets, synthetic data can help balance classes and enhance model training.",
+            "pmids": []
+          }
+        ],
+        "method": "Apply data augmentation techniques such as SMOTE or generative adversarial networks (GANs) to create synthetic patient records with medication and dental procedure features. Incorporate synthetic data into training sets to improve model robustness and generalizability. Validate models on held-out real data subsets.",
+        "data_requirements": [
+          "Initial public datasets with medication and dental procedure data",
+          "Computational resources for synthetic data generation"
+        ]
+      }
+    ]
+  },
+  "checks": [],
+  "rounds": 0,
+  "proposal": {
+    "title": "Machine Learning Prediction of Medication-Related Osteonecrosis of the Jaw (MRONJ) After Tooth Extraction Using Publicly Available Data",
+    "question": "Can machine learning models predict the risk of MRONJ after tooth extraction by leveraging publicly available medication and dental procedure data?",
+    "aims": [
+      "Collect and preprocess publicly available datasets containing medication prescriptions and dental procedure codes relevant to MRONJ risk.",
+      "Engineer predictive features related to MRONJ, including bisphosphonate use and tooth extraction indicators.",
+      "Develop and validate machine learning classifiers to predict MRONJ occurrence using these features.",
+      "Explore synthetic data generation methods to augment limited datasets and improve model performance."
+    ],
+    "methodology": "First, identify and acquire publicly available datasets that include medication prescription data and dental procedure codes. Preprocess these datasets to extract relevant features such as bisphosphonate use and tooth extraction events. Due to the lack of direct MRONJ labels, investigate proxy labels or related outcomes if available. Train machine learning classifiers such as random forest and gradient boosting models using cross-validation to predict MRONJ risk. To address class imbalance and limited labeled data, apply synthetic data generation techniques like SMOTE or GANs to augment training data. Evaluate model performance using metrics including AUC-ROC, precision, recall, and F1-score.",
+    "evaluation": "Model performance will be assessed through cross-validation on available data subsets, focusing on AUC-ROC as the primary metric. Secondary metrics such as precision, recall, and F1-score will be used to evaluate class-specific performance. The impact of synthetic data augmentation will be evaluated by comparing model metrics with and without augmented data.",
+    "data_requirements": [
+      "Public datasets containing medication prescription records with drug codes indicating bisphosphonate use or other relevant medications.",
+      "Public datasets containing dental procedure codes including tooth extraction.",
+      "Labels or proxy indicators for MRONJ occurrence or related adverse outcomes, if available."
+    ],
+    "scientific_claims": [],
+    "risks": [
+      "Public datasets may lack direct labels for MRONJ occurrence, limiting supervised learning capability.",
+      "Medication and procedure data may be incomplete or not sufficiently detailed to capture MRONJ risk factors.",
+      "Synthetic data generation may introduce bias or artifacts that affect model generalizability."
+    ],
+    "assumptions": [
+      "Public datasets contain sufficient medication and dental procedure information relevant to MRONJ risk.",
+      "Proxy labels or related outcomes can be identified to approximate MRONJ occurrence.",
+      "Synthetic data augmentation can improve model robustness despite limited real labeled data."
+    ],
+    "timeline": [
+      {
+        "task": "Dataset identification and acquisition",
+        "weeks": 3
+      },
+      {
+        "task": "Data preprocessing and feature engineering",
+        "weeks": 3
+      },
+      {
+        "task": "Model development and baseline training",
+        "weeks": 3
+      },
+      {
+        "task": "Synthetic data generation and augmented training",
+        "weeks": 2
+      },
+      {
+        "task": "Model evaluation and reporting",
+        "weeks": 1
+      }
+    ],
+    "budget": [
+      {
+        "item": "Cloud computing resources for model training and synthetic data generation",
+        "quantity": 1.0,
+        "unit_cost_usd": 200.0,
+        "assumption": "Use of affordable cloud services for computationally intensive tasks.",
+        "subtotal_usd": 200.0
+      },
+      {
+        "item": "Data acquisition and preprocessing tools (open source)",
+        "quantity": 1.0,
+        "unit_cost_usd": 0.0,
+        "assumption": "Utilize free open-source software and public datasets.",
+        "subtotal_usd": 0.0
+      },
+      {
+        "item": "Miscellaneous expenses (internet, storage)",
+        "quantity": 1.0,
+        "unit_cost_usd": 50.0,
+        "assumption": "Costs for data storage and internet usage.",
+        "subtotal_usd": 50.0
+      }
+    ],
+    "limitations": [
+      "No access to clinical records or radiographs limits the ability to include imaging or detailed clinical features.",
+      "Public datasets may not contain direct MRONJ labels, requiring use of proxy outcomes which may reduce prediction accuracy.",
+      "Limited budget restricts extensive data acquisition or high-performance computing resources."
+    ]
+  },
+  "validation": {
+    "claim_audit": [
+      {
+        "claim": {
+          "text": "There is a lack of publicly available datasets specifically linking MRONJ occurrence after tooth extraction with detailed patient medication and clinical outcome data suitable for machine learning.",
+          "pmids": []
+        },
+        "pmids_valid": false,
+        "supported": false
+      }
+    ],
+    "known_cost_usd": 250.0,
+    "estimated_total_usd": 250.0,
+    "budget_status": "within_assumed_budget",
+    "sequential_weeks": 12,
+    "timeline_over_limit": false,
+    "warning": "Only structured scientific claims are audited; other narrative requires human review. Semantic checks are model judgments."
+  },
+  "revision_rounds": 0,
+  "revision_history": [],
+  "checkpoint": {
+    "thread_id": "mronj-llm-v5-001",
+    "database": "checkpoints/pharmascout.sqlite",
+    "resumed": false
+  },
+  "metrics": {
+    "runtime_seconds": 19.67,
+    "llm_calls": 2,
+    "completed_calls": 2,
+    "failed_calls": 0,
+    "calls_missing_usage": 0,
+    "input_tokens": 1326,
+    "output_tokens": 1170,
+    "total_tokens": 2496,
+    "usage_by_model": {
+      "gpt-4.1-mini-2025-04-14": {
+        "input_token_details": {
+          "cache_read": 0,
+          "audio": 0
+        },
+        "total_tokens": 2496,
+        "output_token_details": {
+          "reasoning": 0,
+          "audio": 0
+        },
+        "input_tokens": 1326,
+        "output_tokens": 1170
+      }
+    },
+    "metrics_scope": "current_run",
+    "search_trace": [],
+    "dataset_search_calls": 0,
+    "papers_retrieved": 0,
+    "papers_included": 0,
+    "revision_rounds": 0
+  },
+  "cumulative_metrics": {
+    "llm_calls": 2,
+    "completed_calls": 2,
+    "failed_calls": 0,
+    "input_tokens": 1326,
+    "output_tokens": 1170,
+    "calls_missing_usage": 0,
+    "total_tokens": 2496,
+    "metrics_scope": "recorded_thread_lifetime",
+    "execution_attempts": 1,
+    "cumulative_runtime_seconds": 19.67
+  },
+  "graph_mermaid": "---\nconfig:\n  flowchart:\n    curve: linear\n---\ngraph TD;\n\t__start__([<p>__start__</p>]):::first\n\tscientist(scientist)\n\tplanner(planner)\n\tvalidate(validate)\n\t__end__([<p>__end__</p>]):::last\n\t__start__ --> scientist;\n\tplanner --> validate;\n\tscientist --> planner;\n\tvalidate --> __end__;\n\tclassDef default fill:#f2f0ff,line-height:1.2\n\tclassDef first fill-opacity:0\n\tclassDef last fill:#bfb6fc\n"
+}
